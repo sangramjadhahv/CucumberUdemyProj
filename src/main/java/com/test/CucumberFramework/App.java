@@ -1,4 +1,4 @@
-package rahulshettyacademy.CucumberFramework;
+package com.test.CucumberFramework;
 
 public class App {
   public static void main(String[] args) {
